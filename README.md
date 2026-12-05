@@ -96,6 +96,11 @@ For more help, check the [docs](https://tair-opensource.github.io/RedisShake/en/
 
 Before migrating data between different major versions of Redis, we recommend using the **[resp-compatibility](https://github.com/tair-opensource/resp-compatibility/)** tool for a compatibility check and consulting the **[compatibility report](https://github.com/tair-opensource/resp-compatibility/blob/main/compatibility_report_en_US.md)** to avoid known breaking changes and bugs.
 
+## Related Tools
+
+- **[clickpaas/RedisShake (`redis-shake-cmd`)](https://github.com/clickpaas/RedisShake)**: A community-maintained CLI wrapper that generates RedisShake TOML configuration files from command-line arguments (with `dry_run` preview) for ad-hoc import/export and filtering tasks.
+
+See [Related Tools](https://tair-opensource.github.io/RedisShake/en/others/tools) for more information. Community tools are independently maintained by their respective authors.
 
 ## History
 

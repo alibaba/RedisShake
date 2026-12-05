@@ -81,6 +81,7 @@ function sidebar(): DefaultTheme.SidebarItem[] {
                 { text: '如何判断数据一致', link: '/zh/others/consistent' },
                 { text: '断点续传', link: '/zh/others/checkpoint' },
                 { text: 'Redis Modules', link: '/zh/others/modules' },
+                { text: '周边工具', link: '/zh/others/tools' },
             ],
         },
     ]

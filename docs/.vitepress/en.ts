@@ -70,6 +70,7 @@ function sidebar(): DefaultTheme.SidebarItem[] {
                 { text: 'How to Verify Data Consistency', link: '/en/others/consistent' },
                 { text: 'Checkpoint', link: '/en/others/checkpoint' },
                 { text: 'Redis Modules', link: '/en/others/modules' },
+                { text: 'Related Tools', link: '/en/others/tools' },
             ],
         },
     ]

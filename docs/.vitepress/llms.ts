@@ -63,6 +63,7 @@ const ORDERED_SECTIONS: Array<{
             'others/consistent.md',
             'others/checkpoint.md',
             'others/modules.md',
+            'others/tools.md',
         ],
     },
 ]
